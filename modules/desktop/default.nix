@@ -120,7 +120,18 @@ in {
       displayManager.plasma-login-manager.enable = true;
 
       # Printing
-      printing.enable = true;
+      printing = {
+        enable = true;
+        drivers = with pkgs; [
+          cups-filters
+          cups-browsed
+        ];
+      };
+      avahi = {
+        enable = true;
+        nssmdns4 = true;
+        openFirewall = true;
+      };
 
       # Intel-specific services
       thermald = lib.mkIf cfg.intel {
