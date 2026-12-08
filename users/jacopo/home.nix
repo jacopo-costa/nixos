@@ -185,6 +185,13 @@ in {
             installation_mode = "force_installed";
             private_browsing = false;
           };
+
+          "amptra@keepa.com" = {
+            default_area = "menupanel";
+            install_url = moz "keepa";
+            installation_mode = "force_installed";
+            private_browsing = false;
+          };
         };
       };
 
